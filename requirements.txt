@@ -1,0 +1,67 @@
+# Core Streamlit and Web Framework
+streamlit>=1.28.0
+
+# Data Science and Machine Learning
+pandas>=1.5.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+plotly>=5.15.0
+
+# Computer Vision and Image Processing
+opencv-python>=4.8.0
+cvzone>=1.5.6
+Pillow>=10.0.0
+
+# Communication and Messaging
+pywhatkit>=5.4
+yagmail>=0.15.293
+tweepy>=4.14.0
+
+# Location and Mapping
+geopy>=2.3.0
+folium>=0.14.0
+
+# Web Scraping and HTTP
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# AI and Language Models
+google-generativeai>=0.3.0
+langchain-google-genai>=0.0.6
+langchain>=0.0.350
+
+# Financial Data
+yfinance>=0.2.18
+
+# System and Process Management
+psutil>=5.9.0
+
+# Email and SMTP
+secure-smtplib>=0.1.1
+
+# Environment and Configuration
+python-dotenv>=1.0.0
+
+# Optional Dependencies (install as needed)
+# Docker SDK (if using Docker programmatically)
+# docker>=6.1.0
+
+# Kubernetes Python Client (if using k8s programmatically)
+# kubernetes>=27.2.0
+
+# SSH Client (if using paramiko instead of system ssh)
+# paramiko>=3.3.0
+
+# Additional ML Libraries (if needed)
+# tensorflow>=2.13.0
+# torch>=2.0.0
+# transformers>=4.30.0
+
+# Database Connectors (if needed)
+# sqlalchemy>=2.0.0
+# pymongo>=4.4.0
+
+# Cloud Services (if needed)
+# boto3>=1.28.0  # AWS
+# azure-storage-blob>=12.17.0  # Azure
+# google-cloud-storage>=2.10.0  # GCP
